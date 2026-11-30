@@ -1,0 +1,5 @@
+{
+  "name": "Gymnastics Club",
+  "description": "Gymnastics club management platform for administrators to manage athletes, coaches, classes, enrollments, attendance, and club analytics.",
+  "requestFramePermissions": []
+}
